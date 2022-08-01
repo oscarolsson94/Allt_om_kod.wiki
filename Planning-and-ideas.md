@@ -24,5 +24,5 @@ Create a swedish platform to host everything related to coding/software developm
 
 # When the platform is built
 * Network with companies in the industry to promote the site to gain traction and traffic to the site
-* Look for investors or croudfunding for the site, also collaborations for website content (courses/blog posts/events etc)
+* Look for investors or crowdfunding for the site, also collaborations for website content (courses/blog posts/events etc)
 * Build business relations with established companies, if sites gains traction, advertise events/happenings for said companies.
